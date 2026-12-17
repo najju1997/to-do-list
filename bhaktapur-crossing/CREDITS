@@ -1,0 +1,21 @@
+How to Cross the Square (Bhaktapur Safety Card No. 3), 32 s
+Everything in the picture is drawn in code; no footage, photographs, video generation or image generators. No voice.
+
+FONTS (SIL Open Font License 1.1, self-hosted in fonts/, licence texts alongside)
+- Oleo Script Bold, Alfa Slab One, Jost: Google Fonts, https://github.com/google/fonts/tree/main/ofl
+
+MUSIC AND SOUND SAMPLES (all CC0 1.0), played by an original score written for this film (mix.py)
+- Vibraphone, flute, muted trumpet, hi-hat, snare (brush taps), shaker, Nepalese hand bells: VCSL, Versilian Community Sample Library, and VSCO 2 CE, Versilian Studios
+- Pizzicato jazz double bass: Karoryfer Samples (Sneakybass), https://github.com/sfzinstruments
+- Bongos: FreePats world percussion, https://freepats.zenvoid.org
+- Truck horn, cow, pigeons, wings, slide whistle, foley and room tone: synthesised in numpy for this film (core/audio/sfx.py helpers, MIT).
+
+CODE
+- engine/toon.js (the off-register cel look, ink line, type helpers): copied from the Lemo-Opuscar library's Mid-century Cartoon style, MIT License.
+  Copyright (c) 2026 SecondFirst Pty Ltd, trading as LemoLab (created by Lemomo). https://github.com/lemomo-ai/lemo-opuscar
+- Render, mux and mix tools: the same library's core/ (MIT).
+- Everything else (film.js, assets.js, mix.py, build.sh) was written for this film.
+
+NOTES
+- The temple is a generic five-tier pagoda drawn in plain geometry, not a copy of any specific monument's carving. "HORN OK PLEASE" is a common painted roadside phrase on trucks in South Asia. No brands, logos or real people.
+- The ffmpeg used for the final master was 9.0.2 (imageio-ffmpeg's static build); the system ffmpeg (6.1) is too old for core/render/mux.sh.
